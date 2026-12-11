@@ -1,11 +1,11 @@
-package redactedrice.rompacker;
+package redactedrice.gbc.rompacker;
 
 
 import java.io.IOException;
 
-import redactedrice.gbcframework.QueuedWriter;
-import redactedrice.gbcframework.addressing.AddressRange;
-import redactedrice.gbcframework.addressing.AssignedAddresses;
+import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.framework.addressing.AddressRange;
+import redactedrice.gbc.framework.addressing.AssignedAddresses;
 
 public class HybridBlock {
     private FixedBlock fixed;

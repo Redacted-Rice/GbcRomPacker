@@ -1,9 +1,9 @@
-package redactedrice.rompacker;
+package redactedrice.gbc.rompacker;
 
 
-import redactedrice.gbcframework.SegmentedByteBlock;
-import redactedrice.gbcframework.addressing.BankRange;
-import redactedrice.gbcframework.addressing.PrioritizedBankRange;
+import redactedrice.gbc.framework.SegmentedByteBlock;
+import redactedrice.gbc.framework.addressing.BankRange;
+import redactedrice.gbc.framework.addressing.PrioritizedBankRange;
 
 import java.util.ArrayList;
 import java.util.Comparator;
