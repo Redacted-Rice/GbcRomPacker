@@ -1,17 +1,17 @@
-package redactedrice.rompacker;
+package redactedrice.gbc.rompacker;
 
 
 import java.io.IOException;
 import java.util.Iterator;
 import java.util.Set;
 
-import redactedrice.gbcframework.QueuedWriter;
-import redactedrice.gbcframework.SegmentNamingUtils;
-import redactedrice.gbcframework.SegmentedByteBlock;
-import redactedrice.gbcframework.addressing.AssignedAddresses;
-import redactedrice.gbcframework.addressing.BankAddress;
-import redactedrice.gbcframework.addressing.BankAddress.BankAddressLimitType;
-import redactedrice.gbcframework.addressing.BankAddress.BankAddressToUseType;
+import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.framework.SegmentNamingUtils;
+import redactedrice.gbc.framework.SegmentedByteBlock;
+import redactedrice.gbc.framework.addressing.AssignedAddresses;
+import redactedrice.gbc.framework.addressing.BankAddress;
+import redactedrice.gbc.framework.addressing.BankAddress.BankAddressLimitType;
+import redactedrice.gbc.framework.addressing.BankAddress.BankAddressToUseType;
 
 public abstract class AllocBlock {
     public static final String END_OF_DATA_BLOCK_SUBSEG_LABEL = "__end_of_data_block__";

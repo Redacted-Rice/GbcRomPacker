@@ -1,4 +1,4 @@
-package redactedrice.rompacker;
+package redactedrice.gbc.rompacker;
 
 
 import java.util.LinkedList;
@@ -7,11 +7,11 @@ import java.util.ListIterator;
 import java.util.SortedMap;
 import java.util.TreeMap;
 
-import redactedrice.gbcframework.RomConstants;
-import redactedrice.gbcframework.addressing.AddressRange;
-import redactedrice.gbcframework.addressing.AssignedAddresses;
-import redactedrice.gbcframework.addressing.BankAddress;
-import redactedrice.gbcframework.utils.RomUtils;
+import redactedrice.gbc.framework.RomConstants;
+import redactedrice.gbc.framework.addressing.AddressRange;
+import redactedrice.gbc.framework.addressing.AssignedAddresses;
+import redactedrice.gbc.framework.addressing.BankAddress;
+import redactedrice.gbc.framework.utils.RomUtils;
 
 public class DataManager {
     // TODO: Add a config file/interface for blocks to consider not free as well?

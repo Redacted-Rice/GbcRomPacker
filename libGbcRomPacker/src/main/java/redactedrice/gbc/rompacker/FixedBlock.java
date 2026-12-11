@@ -1,9 +1,9 @@
-package redactedrice.rompacker;
+package redactedrice.gbc.rompacker;
 
 
-import redactedrice.gbcframework.SegmentedByteBlock;
-import redactedrice.gbcframework.addressing.AddressRange;
-import redactedrice.gbcframework.addressing.BankAddress;
+import redactedrice.gbc.framework.SegmentedByteBlock;
+import redactedrice.gbc.framework.addressing.AddressRange;
+import redactedrice.gbc.framework.addressing.BankAddress;
 
 public class FixedBlock extends AllocBlock {
     private BankAddress address;
