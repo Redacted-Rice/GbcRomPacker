@@ -10,7 +10,12 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "0.10.0"
 }
 
-includeBuild("../GbcFramework")
-
 rootProject.name = "GbcRomPacker"
+
 include("libGbcRomPacker")
+
+val gbcFrameworkDir = settingsDir.parentFile.resolve("GbcFramework")
+
+if (gbcFrameworkDir.isDirectory) {
+    includeBuild(gbcFrameworkDir)
+}
