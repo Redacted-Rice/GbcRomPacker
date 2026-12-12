@@ -1,6 +1,5 @@
 package redactedrice.gbc.rompacker;
 
-
 import java.io.IOException;
 
 import redactedrice.gbc.framework.QueuedWriter;
