@@ -1,11 +1,10 @@
 package redactedrice.gbc.rompacker;
 
-
 import java.util.List;
 import java.util.SortedSet;
 
-import redactedrice.gbc.framework.SegmentedByteBlock;
 import redactedrice.gbc.framework.RomConstants;
+import redactedrice.gbc.framework.SegmentedByteBlock;
 import redactedrice.gbc.framework.addressing.PrioritizedBankRange;
 
 public class UnconstrainedMoveBlock extends MovableBlock {

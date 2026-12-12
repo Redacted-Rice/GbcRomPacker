@@ -1,10 +1,5 @@
 package redactedrice.gbc.rompacker;
 
-
-import redactedrice.gbc.framework.SegmentedByteBlock;
-import redactedrice.gbc.framework.addressing.BankRange;
-import redactedrice.gbc.framework.addressing.PrioritizedBankRange;
-
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.Iterator;
@@ -12,6 +7,10 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.SortedSet;
 import java.util.TreeSet;
+
+import redactedrice.gbc.framework.SegmentedByteBlock;
+import redactedrice.gbc.framework.addressing.BankRange;
+import redactedrice.gbc.framework.addressing.PrioritizedBankRange;
 
 public class MovableBlock extends AllocBlock {
     public static final Comparator<MovableBlock> PRIORITY_SORTER = new PrioritySorter();
@@ -60,8 +59,7 @@ public class MovableBlock extends AllocBlock {
     }
 
     public void addAllowableBankRange(int priority, byte startBank, byte stopBankExclusive) {
-        allowableBankPreferences
-                .add(new PrioritizedBankRange(priority, startBank, stopBankExclusive));
+        allowableBankPreferences.add(new PrioritizedBankRange(priority, startBank, stopBankExclusive));
     }
 
     public SortedSet<PrioritizedBankRange> getAllowableBankPreferences() {

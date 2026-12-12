@@ -1,6 +1,5 @@
 package redactedrice.gbc.rompacker;
 
-
 import redactedrice.gbc.framework.SegmentedByteBlock;
 import redactedrice.gbc.framework.addressing.AddressRange;
 import redactedrice.gbc.framework.addressing.BankAddress;

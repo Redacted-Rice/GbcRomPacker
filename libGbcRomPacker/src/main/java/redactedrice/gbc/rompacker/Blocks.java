@@ -1,6 +1,5 @@
 package redactedrice.gbc.rompacker;
 
-
 import java.io.IOException;
 import java.util.HashSet;
 import java.util.LinkedList;
@@ -27,8 +26,8 @@ public class Blocks {
     }
 
     /**
-     * Copies blanked address ranges only. Allocated fixed/hybrid/movable blocks are rebuilt at
-     * write time and are not carried over.
+     * Copies blanked address ranges only. Allocated fixed/hybrid/movable blocks are rebuilt at write time and are not
+     * carried over.
      */
     public Blocks copy() {
         Blocks copy = new Blocks();

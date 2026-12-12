@@ -1,6 +1,5 @@
 package redactedrice.gbc.rompacker;
 
-
 import java.util.LinkedList;
 import java.util.List;
 import java.util.ListIterator;
@@ -167,9 +166,8 @@ public class DataManager {
         // For each bank, pack and remove any excess
         List<MovableBlock> bankAllocsThatDontFit = new LinkedList<>();
         for (AllocatableBank bank : freeSpace.values()) {
-            foundAllocThatDoesntFit =
-                    bank.checkForAndRemoveExcessAllocs(bankAllocsThatDontFit, assignedAddresses)
-                            || foundAllocThatDoesntFit;
+            foundAllocThatDoesntFit = bank.checkForAndRemoveExcessAllocs(bankAllocsThatDontFit, assignedAddresses)
+                    || foundAllocThatDoesntFit;
             allocsThatDontFit.addAll(bankAllocsThatDontFit);
         }
 
